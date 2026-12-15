@@ -1,0 +1,16 @@
+# Project tasks. Use single-line literal strings. Inline comments appear in help.
+[build]
+default = 'library'
+library = 'cargo build -p dioxus' # Build the Dioxus library.
+cli = 'cargo build -p dioxus-cli' # Build the dx CLI.
+
+[test]
+default = 'core'
+core = 'cargo test -p dioxus-core' # Run the core library tests.
+workspace = 'cargo test --workspace --tests' # Run the workspace integration tests, as in CI.
+
+[examples]
+default = 'calculator'
+calculator = 'cargo run --example calculator' # Desktop calculator.
+clock = 'cargo run --example clock' # Desktop clock.
+web-clock = 'dx serve --example clock --platform web -- --no-default-features' # Serve the clock in a browser with dx.
