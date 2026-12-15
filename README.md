@@ -230,6 +230,9 @@ Dioxus has grown from a side project to a small team of fulltime engineers. Than
 
 ## Running the examples
 
+Run `./run.sh` for the project task menu, or `./run.sh examples --help` for
+examples and their underlying commands. Defaults live in [`run.toml`](run.toml).
+
 > The examples in the main branch of this repository target the git version of dioxus and the CLI. If you are looking for examples that work with the latest stable release of dioxus, check out the [0.6 branch](https://github.com/DioxusLabs/dioxus/tree/v0.6/examples).
 
 The examples in the top level of this repository can be run with:
